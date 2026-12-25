@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - egui 0.38 (`>=0.38, <0.39`). The API is unchanged.
+- The minimum Rust version is now 1.95, which egui 0.38 requires.
 
 ## [0.3.0] - 2026-10-31
 

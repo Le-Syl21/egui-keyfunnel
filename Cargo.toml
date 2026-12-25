@@ -2,7 +2,7 @@
 name = "egui-keyfunnel"
 version = "0.4.0"
 edition = "2021"
-rust-version = "1.92"
+rust-version = "1.95"
 authors = ["Sylvain Gargasson <sylvain.gargasson@gmail.com>"]
 description = "Funnel keyboard input to a single egui viewport — an egui Plugin for multi-viewport kiosk/cabinet apps where secondary windows must not capture the keyboard."
 keywords = ["egui", "keyboard", "viewport", "kiosk", "input"]
